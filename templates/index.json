@@ -25,6 +25,19 @@
             "button_link": "shopify://products/pan-de-molde-proteico"
           }
         },
+        "slide_HFDpqY": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/Hero_a93ca044-7993-4cc1-88c2-86345e02bb1a.webp",
+            "mobile_image": "shopify://shop_images/Home-Slide_5-Mobile.webp",
+            "image_alt": "Muffin de Limón y Amapolas, Muffin de Chocolate y Croissants",
+            "heading": "El antojo",
+            "accent_heading": "de comer mejor.",
+            "text": "<p>Croissants y muffins reinventados para que disfrutes tus momentos favoritos sin renunciar al sabor.</p>",
+            "button_label": "Descubrí nuestros antojos",
+            "button_link": "shopify://collections/antojos"
+          }
+        },
         "slide_JkMz9F": {
           "type": "slide",
           "settings": {
@@ -67,6 +80,7 @@
       },
       "block_order": [
         "hero_main",
+        "slide_HFDpqY",
         "slide_JkMz9F",
         "slide_QHftPj",
         "slide_XUjUwF"
