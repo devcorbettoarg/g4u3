@@ -12,19 +12,6 @@
     "g4u_hero": {
       "type": "g4u-hero",
       "blocks": {
-        "hero_main": {
-          "type": "slide",
-          "settings": {
-            "image": "shopify://shop_images/slider-1-desktop.webp",
-            "mobile_image": "shopify://shop_images/slider-1-Mobile.webp",
-            "image_alt": "Pan de molde G4U sobre una tabla de madera",
-            "heading": "El pan de siempre,",
-            "accent_heading": "beneficios reales",
-            "text": "<p>Desarrollamos una harina funcional propia y logramos un pan tan rico como el de siempre, para que no tengas que elegir entre sabor y bienestar.</p>",
-            "button_label": "Descubrí nuestro pan de molde",
-            "button_link": "shopify://products/pan-de-molde-proteico"
-          }
-        },
         "slide_QHftPj": {
           "type": "slide",
           "settings": {
@@ -36,6 +23,19 @@
             "text": "<p>Llegó el pan dulce G4U de almendras y chocolate, sin azúcar. La tradición de siempre, con otra fórmula.</p>",
             "button_label": "Probalo estas fiestas",
             "button_link": "shopify://products/pan-dulce"
+          }
+        },
+        "hero_main": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/slider-1-desktop.webp",
+            "mobile_image": "shopify://shop_images/slider-1-Mobile.webp",
+            "image_alt": "Pan de molde G4U sobre una tabla de madera",
+            "heading": "El pan de siempre,",
+            "accent_heading": "beneficios reales",
+            "text": "<p>Desarrollamos una harina funcional propia y logramos un pan tan rico como el de siempre, para que no tengas que elegir entre sabor y bienestar.</p>",
+            "button_label": "Descubrí nuestro pan de molde",
+            "button_link": "shopify://products/pan-de-molde-proteico"
           }
         },
         "slide_HFDpqY": {
@@ -79,8 +79,8 @@
         }
       },
       "block_order": [
-        "hero_main",
         "slide_QHftPj",
+        "hero_main",
         "slide_HFDpqY",
         "slide_JkMz9F",
         "slide_XUjUwF"
