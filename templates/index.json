@@ -54,14 +54,14 @@
         "slide_QHftPj": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/slider-3-desktop.webp",
-            "mobile_image": "shopify://shop_images/Home-Slide_3-Mobile.webp",
+            "image": "shopify://shop_images/Home-Slide_6-Desktop.webp",
+            "mobile_image": "shopify://shop_images/Home-Slide_6-Desktop.webp",
             "image_alt": "Pan de molde G4U sobre una tabla de madera",
-            "heading": "TORTILLAS",
-            "accent_heading": "EN VERSIÓN PROTEICA",
-            "text": "<p>Una tortilla, infinitas posibilidades. Disfrutá tus recetas favoritas con más proteína y menos carbohidratos.</p>",
-            "button_label": "Descubrí las tortillas G4U",
-            "button_link": "shopify://products/tortillas"
+            "heading": "El clásico de",
+            "accent_heading": "las fiestas evolucionó.",
+            "text": "<p>Llegó el pan dulce G4U de almendras y chocolate, sin azúcar. La tradición de siempre, con otra fórmula.</p>",
+            "button_label": "Probalo estas fiestas",
+            "button_link": "shopify://products/pan-dulce"
           }
         },
         "slide_XUjUwF": {

@@ -46,9 +46,10 @@
             "heading": "Productos",
             "description": "<p>Con G4U volvés a disfrutar del pan de siempre, pero con beneficios reales.</p>",
             "products": [
+              "pan-dulce",
               "pan-de-molde-proteico",
-              "tortillas",
-              "prepizza"
+              "prepizza",
+              "tortillas"
             ],
             "products_to_show": 3,
             "cta_label": "Ver todos",
